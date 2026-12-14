@@ -14,7 +14,7 @@
 
 <section lang="ja" id="ja">
 <h1>サポート</h1>
-<p class="meta">SpreadPage は、自分の漫画（ZIP / CBZ）・PDF・EPUB を、WebDAV サーバーや「ファイル」アプリのフォルダから読むリーダーです。</p>
+<p class="meta">SpreadPage は、自分の漫画（ZIP / CBZ）・PDF・EPUB を、自分のサーバー（WebDAV・SMB・OPDS）や「ファイル」アプリのフォルダから読むリーダーです。</p>
 
 <div class="card">
 <p><strong>お問い合わせ・不具合の報告:</strong>
@@ -25,7 +25,13 @@
 <h2>本を読むには</h2>
 <ul>
 <li><strong>試してみる:</strong> 最初の画面の「サンプルの本で試す」を押すと、サンプルの本が「端末内の本」に入ります。</li>
-<li><strong>WebDAV サーバー:</strong> 「本の場所を追加」→「WebDAV サーバー」で、URL・ユーザー名・パスワードを入れます。</li>
+<li><strong>サーバー（WebDAV・SMB・OPDS）:</strong> 「本の場所を追加」→「サーバー (WebDAV・SMB・OPDS)」で種類を選び、場所・ユーザー名・パスワードを入れます。
+<ul>
+<li>WebDAV: サーバーの URL を入れます。</li>
+<li>SMB（NAS や Windows の共有フォルダ）: 「smb://サーバー/共有フォルダの名前」の形で入れます。ゲストでつなぐなら、ユーザー名とパスワードは空のままにします。</li>
+<li>OPDS（Komga・Kavita・Calibre などの本棚サーバー）: カタログの URL を入れます。</li>
+</ul>
+SMB と OPDS は、バージョン 1.1.0 から使えます（それより前の版では、メニューは「WebDAV サーバー」と出ます）。</li>
 <li><strong>「ファイル」アプリのフォルダ:</strong> 「本の場所を追加」→「フォルダ」で、iCloud Drive などのフォルダを選びます。</li>
 <li><strong>端末内の本:</strong> 「ファイル」アプリの「この iPhone 内 › SpreadPage」に本を置くか、ほかのアプリの「共有」から SpreadPage を選びます。</li>
 </ul>
@@ -41,6 +47,8 @@
 <h2>よくある質問</h2>
 <p><strong>サーバーにつながりません。</strong><br>
 URL・ユーザー名・パスワードを確かめてください。暗号化されていない接続（http）は、同じネットワークの中のサーバーにだけ使えます。インターネット上のサーバーには https の URL が必要です。</p>
+<p><strong>SMB でつながりません。</strong><br>
+対応しているのは SMB 2.0 / 2.1 です。サーバーが SMB 3 だけを許す設定や、通信の暗号化を必須にする設定になっていると、つながりません。SMB の通信は暗号化されないので、同じネットワークの中のサーバーで使ってください。</p>
 <p><strong>pCloud につながりません。</strong><br>
 アカウントを作った地域（米国 / EU）を選んでください。2 段階認証を有効にしていると、WebDAV では接続できません。Apple や Google で登録したアカウントは、先に pCloud のパスワードを作る必要があります。</p>
 <p><strong>通信できないところで読みたい。</strong><br>
@@ -56,7 +64,7 @@ URL・ユーザー名・パスワードを確かめてください。暗号化�
 
 <section lang="en" id="en">
 <h1>Support</h1>
-<p class="meta">SpreadPage is a reader for your own comics (ZIP / CBZ), PDFs and EPUBs, stored on a WebDAV server or in folders in the Files app.</p>
+<p class="meta">SpreadPage is a reader for your own comics (ZIP / CBZ), PDFs and EPUBs, stored on your own server (WebDAV, SMB or OPDS) or in folders in the Files app.</p>
 
 <div class="card">
 <p><strong>Questions and bug reports:</strong>
@@ -67,7 +75,13 @@ It helps to include the app version (at the bottom of Settings) and what happene
 <h2>Getting your books into the app</h2>
 <ul>
 <li><strong>Try it first:</strong> tap "Try the Sample Books" on the first screen. Sample books are added to "On This Device".</li>
-<li><strong>WebDAV server:</strong> choose Add Location › WebDAV Server, then enter the URL, username and password.</li>
+<li><strong>A server (WebDAV, SMB or OPDS):</strong> choose Add Location › Server (WebDAV, SMB, OPDS), pick the type, then enter the location, username and password.
+<ul>
+<li>WebDAV: enter the server's URL.</li>
+<li>SMB (a NAS or a Windows shared folder): enter it as "smb://server/share-name". To connect as a guest, leave the username and password empty.</li>
+<li>OPDS (a library server such as Komga, Kavita or Calibre): enter the catalog URL.</li>
+</ul>
+SMB and OPDS are available from version 1.1.0 (in earlier versions the menu item is "WebDAV Server").</li>
 <li><strong>A folder in Files:</strong> choose Add Location › Folder, then pick a folder such as one in iCloud Drive.</li>
 <li><strong>On this device:</strong> put books in Files › On My iPhone › SpreadPage, or choose SpreadPage from the Share menu in another app.</li>
 </ul>
@@ -83,6 +97,8 @@ It helps to include the app version (at the bottom of Settings) and what happene
 <h2>Frequently asked questions</h2>
 <p><strong>I can't connect to my server.</strong><br>
 Check the URL, username and password. Unencrypted connections (http) only work for servers on your local network; servers on the internet need an https URL.</p>
+<p><strong>I can't connect over SMB.</strong><br>
+The app supports SMB 2.0 and 2.1. It can't connect if the server allows only SMB 3 or requires encryption. SMB traffic is not encrypted, so use it with servers on your local network.</p>
 <p><strong>I can't connect to pCloud.</strong><br>
 Choose the region where you created your account (US or EU). Accounts with two-factor authentication can't connect over WebDAV. If you signed up with Apple or Google, set a pCloud password first.</p>
 <p><strong>I want to read offline.</strong><br>
