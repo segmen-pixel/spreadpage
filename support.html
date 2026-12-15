@@ -29,7 +29,7 @@
 <ul>
 <li>WebDAV: サーバーの URL を入れます。</li>
 <li>SMB（NAS や Windows の共有フォルダ）: 「smb://サーバー/共有フォルダの名前」の形で入れます。ゲストでつなぐなら、ユーザー名とパスワードは空のままにします。</li>
-<li>OPDS（Komga・Kavita・Calibre などの本棚サーバー）: カタログの URL を入れます。</li>
+<li>OPDS（Komga・Kavita・Calibre などの本棚サーバー）: カタログの URL を入れます。Calibre の「コンテンツサーバー」なら <code>http://（Calibre を動かしているパソコンのアドレス）:8080/opds</code> の形です（ポートは Calibre の設定のもの）。</li>
 </ul>
 SMB と OPDS は、バージョン 1.1.0 から使えます（それより前の版では、メニューは「WebDAV サーバー」と出ます）。</li>
 <li><strong>「ファイル」アプリのフォルダ:</strong> 「本の場所を追加」→「フォルダ」で、iCloud Drive などのフォルダを選びます。</li>
@@ -79,7 +79,7 @@ It helps to include the app version (at the bottom of Settings) and what happene
 <ul>
 <li>WebDAV: enter the server's URL.</li>
 <li>SMB (a NAS or a Windows shared folder): enter it as "smb://server/share-name". To connect as a guest, leave the username and password empty.</li>
-<li>OPDS (a library server such as Komga, Kavita or Calibre): enter the catalog URL.</li>
+<li>OPDS (a library server such as Komga, Kavita or Calibre): enter the catalog URL. For the Calibre Content server it looks like <code>http://(address of the computer running Calibre):8080/opds</code> (use the port set in Calibre).</li>
 </ul>
 SMB and OPDS are available from version 1.1.0 (in earlier versions the menu item is "WebDAV Server").</li>
 <li><strong>A folder in Files:</strong> choose Add Location › Folder, then pick a folder such as one in iCloud Drive.</li>
@@ -114,5 +114,6 @@ Turn on "Lock with Face ID (Touch ID)" in Settings.</p>
 
 <footer><a href="./">SpreadPage</a><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></footer>
 </main>
+<script src="lang.js"></script>
 </body>
 </html>

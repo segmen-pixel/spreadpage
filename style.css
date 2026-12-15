@@ -29,3 +29,7 @@ li { margin: .3rem 0; }
 section[lang] + section[lang] { margin-top: 4rem; padding-top: 2rem; border-top: 3px solid var(--line); }
 footer { margin-top: 4rem; color: var(--muted); font-size: .9rem; }
 footer a { margin-right: 1rem; }
+/* lang.js が片方の言語だけを出しているとき */
+section[hidden] { display: none; }
+html.one-lang section[lang] + section[lang] { margin-top: 0; padding-top: 0; border-top: 0; }
+nav.lang a[aria-current] { color: var(--fg); font-weight: 700; text-decoration: none; }
